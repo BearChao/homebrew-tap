@@ -1,13 +1,13 @@
 cask "translatewindow" do
-  version "1.6.12"
+  version "1.6.13"
 
   on_arm do
-    sha256 "086367de47477e937e5c2b77a41b5662c6a570b97f41c99d291146d0e84a5130"
+    sha256 "91c96e0eeabc96ba1153e35061e8326672766403b88980c9cd7f959d09313056"
 
     url "https://release.bearchao.com/translate-window/updates/TranslateWindow-#{version}.dmg"
   end
   on_intel do
-    sha256 "ecc31909c15fb84f0023ee9f10af2813dbf02e94c67150afcc80fba20c1d229c"
+    sha256 "a82897bb80e1c4a3d71c4b5a71474b7b12bc06c38d26a2255bd33898de691884"
 
     url "https://release.bearchao.com/translate-window/updates/intel/TranslateWindow-Intel-#{version}.dmg"
   end
